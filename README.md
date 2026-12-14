@@ -14,9 +14,7 @@ An end-to-end **Power BI** analysis of ShopNest, an online retail store. The rep
 - [Dashboard Insights]
 - [Key Takeaways]
 - [Recommendations]
-- [How to Use This Project]
-- [Repository Structure]
-- [Author]
+
 
 ---
 
