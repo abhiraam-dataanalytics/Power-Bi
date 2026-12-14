@@ -1,6 +1,6 @@
 # Power-Bi
 
-# 🛒 ShopNest: Sales & Delivery Performance Dashboard
+# 🛒 Sales & Delivery Performance Dashboard
 
 
 An end-to-end **Power BI** analysis of ShopNest, an online retail store. The report covers sales performance, delivery delays, customer payment behaviour, product ratings, regional sales and revenue trends over time.
